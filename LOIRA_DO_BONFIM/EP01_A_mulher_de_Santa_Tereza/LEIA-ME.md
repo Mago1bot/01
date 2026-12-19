@@ -4,6 +4,10 @@ Episódio animado em HTML · 16:9 (1920×1080) · **1:59** · estilo ilustrado c
 
 > **MATERIAL INTERNO. Nada publicar sem o OK do Alan.**
 
+## Versão v2: padrão Santa Maria (recomendada)
+
+`EP01_A_mulher_de_Santa_Tereza_v2_PADRAO_SANTA_MARIA.html`: mesmo roteiro, tempos e narração, agora com 10 ilustrações no estilo do Santa Maria (`imagens_v2/`). Para refazer: `node fonte/montar_episodio_v2.js`.
+
 ## Arquivos
 
 | Arquivo | O que é |

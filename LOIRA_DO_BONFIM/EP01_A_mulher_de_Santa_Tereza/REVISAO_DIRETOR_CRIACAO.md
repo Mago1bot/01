@@ -36,3 +36,17 @@ Processo: 1) desenhar todas as imagens (personagens, ambientes, quadros-chave) �
 - Comparar lado a lado com o Santa Maria (pasta não acessível nesta sessão) e ajustar a paleta, se preciso.
 - Conferir a data de 1897 em fonte primária.
 - Aprovação final: Alan.
+
+## Rodada 3: versão v2 no padrão Santa Maria
+
+Ilustrações novas (`imagens_v2/S01–S10.png`, 1920×1080), feitas no gerador de imagens do Canva usando 4 imagens do Santa Maria como referência de estilo. O episódio anima por cima delas: câmera lenta, neblina, luz tremendo, poeira e retícula.
+
+| Ponto | Avaliação / correção |
+|---|---|
+| Estilo | Nanquim, noite verde-petróleo e luz quente como foco: perto do Santa Maria. Aprovado. |
+| A mulher | Cabelo platinado, vestido marfim e cinto vinho iguais no S03, S04 e S06. Aprovado. |
+| Motorista | Mesmo tipo (pele morena, cabelo crespo, barba, jaqueta), mas o rosto varia um pouco entre o S02, o S07 e o S09. **Atenção:** refazer se for exigida trava total de rosto. |
+| S09 (gancho) | A imagem já trazia o vulto no retrovisor. O espelho fica coberto e só revela o vulto entre 8,2 e 9,7 s, piscando, coerente com "parece vazio". |
+| S06 / S07 | Neblina reduzida (0,5 → 0,35 / 0,32): cobria as pernas e o carro. |
+| S05 | Mapa do trajeto entra como inserto sobre a ilustração, mantendo o dado DOCUMENTADO. |
+| Técnica | Sem erros de console. Arquivo único de 3,3 MB. |
